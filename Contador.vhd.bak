@@ -1,0 +1,16 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+use IEEE.numeric_std.all;
+
+entity Contador is 
+	port(
+		clk	: 	in std_logic;
+		Q		: 	in std_logic;
+		F		: 	inout std_logic
+	);
+end Contador;
+
+architecture behavioral of Contador is
+
+signal count: unsigned(27 downto 0) := (others => '0');
+signal clkint: std_logic := '0';
